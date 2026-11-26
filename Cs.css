@@ -60,6 +60,19 @@ body{
     font-size: 20px;
 }
 
+.block3::before{
+    content: "After str";
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 101, 101);
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
 .block2::after{
     content: "after str";
     width: 100px;
@@ -71,4 +84,8 @@ body{
     justify-content: center;
     align-items: center;
     text-align: center;
+}
+
+.block2:hover::after {
+    background-color: blue;
 }
